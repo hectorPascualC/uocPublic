@@ -1,0 +1,73 @@
+{
+  "eina": "Datawrapper",
+  "versio": "2026-12-23",
+  "web": "https://hectorpascualc.github.io/uocPublic/10-Infografia/PAC04/",
+  "visualitzacions": {
+    "mapa": {
+      "id": "phgC0",
+      "url": "https://datawrapper.dwcdn.net/phgC0/1/",
+      "csv": "mapa_2019.csv"
+    },
+    "taula": {
+      "id": "lz0P9",
+      "url": "https://datawrapper.dwcdn.net/lz0P9/1/",
+      "csv": "taula_2019.csv"
+    },
+    "per_habitant": {
+      "id": "VI34q",
+      "url": "https://datawrapper.dwcdn.net/VI34q/1/",
+      "csv": "evolucio_per_habitant.csv"
+    },
+    "totals": {
+      "id": "MOiuV",
+      "url": "https://datawrapper.dwcdn.net/MOiuV/1/",
+      "csv": "evolucio_totals.csv"
+    }
+  },
+  "cobertura": {
+    "paisos_territoris": 213,
+    "observacions_2019": 211,
+    "valors_per_habitant_2019": 208,
+    "valors_totals_2019": 210,
+    "arees_amb_valor_al_mapa": 193
+  },
+  "base_mapa": "World, biblioteca de Datawrapper",
+  "codis_sense_correspondencia": [
+    "AIA",
+    "ABW",
+    "BMU",
+    "BES",
+    "COK",
+    "FRO",
+    "TCA",
+    "VGB",
+    "XKX",
+    "MSR",
+    "NIU",
+    "NCL",
+    "PYF",
+    "SPM",
+    "SHN",
+    "SXM",
+    "WLF"
+  ],
+  "interaccions": [
+    "tooltips i fixacio amb clic",
+    "zoom del mapa",
+    "ressaltat des de la llegenda",
+    "cerca i ordenacio de la taula",
+    "paginacio",
+    "canvi de mesura al comparador",
+    "consulta anual de les linies"
+  ],
+  "comparacio": {
+    "paisos": [
+      "ESP",
+      "USA",
+      "CHN"
+    ],
+    "inici": 1990,
+    "final": 2019
+  },
+  "preparacio": "Mateixa seleccio netejada de la PAC04. Els CSV per a Datawrapper son transformacions de presentacio; no substitueixen els valors originals."
+}

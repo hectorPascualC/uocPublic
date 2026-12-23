@@ -4,18 +4,19 @@
 
 [Obrir el prototip a GitHub Pages](https://hectorpascualc.github.io/uocPublic/10-Infografia/PAC04/)
 
-Prototip acadèmic d’Hèctor Pascual Comín per al Grau de Multimèdia de la UOC. L’Observatori del Carboni és una ONG fictícia creada per a aquesta activitat.
+Proposta acadèmica d’Hèctor Pascual Comín per a una ONG fictícia. El mapa, la taula amb barres i les dues gràfiques de línies s’han creat i publicat amb **Datawrapper**. El web de GitHub Pages els integra i permet canviar de secció i de mesura.
 
-## Què es pot explorar
-
-- Mapa de CO₂ per habitant, amb l’any 2019 com a vista inicial.
-- Selecció d’any entre 1990 i 2019, filtre de regió i cerca de països.
-- Classificació per emissions totals o per habitant.
-- Comparació temporal de fins a quatre països.
-- Explicació de les dades, limitacions i descàrrega en CSV.
+| Visualització | Datawrapper | CSV |
+|---|---|---|
+| Mapa de CO₂ per habitant, 2019 | https://datawrapper.dwcdn.net/phgC0/1/ | `dades/mapa_2019.csv` |
+| Taula amb cerca, ordenació i barres, 2019 | https://datawrapper.dwcdn.net/lz0P9/1/ | `dades/taula_2019.csv` |
+| Evolució per habitant, 1990–2019 | https://datawrapper.dwcdn.net/VI34q/1/ | `dades/evolucio_per_habitant.csv` |
+| Evolució de totals, 1990–2019 | https://datawrapper.dwcdn.net/MOiuV/1/ | `dades/evolucio_totals.csv` |
 
 ## Dades i funcionament
 
-El prototip utilitza el fitxer docent `Dataset_PAC4_InfyViz.xlsx`, amb els canvis de neteja explicats a «Sobre les dades». Les dades absents es mantenen com a absents. No s’han substituït per una versió més recent del conjunt de dades.
+Font: `Dataset_PAC4_InfyViz.xlsx`, facilitat a l’aula. Es conserva la selecció netejada i el registre de canvis. Les absències es mantenen. El mapa fa servir la base World de Datawrapper: hi ha 193 àrees amb valor; la taula inclou els 213 països i territoris de la selecció. Les línies comparen Espanya, els Estats Units i la Xina.
 
-`index.html` conté el codi, les dades i la geometria del mapa. Es pot obrir directament i no necessita cap compilació ni servei de servidor. La geometria és de Natural Earth, de domini públic; l’avís de llicència de la projecció adaptada de d3-geo està inclòs al fitxer.
+`index.html` només conté la presentació, la navegació i la integració responsive dels gràfics publicats. Cal connexió a Internet per carregar Datawrapper. No hi ha credencials ni cap servei propi de servidor. Els identificadors, la cobertura i les interaccions consten a `visualitzacions.json`.
+
+Versió adaptada a Datawrapper el 23 de desembre de 2026. La versió anterior programada es conserva a l’historial de Git.
