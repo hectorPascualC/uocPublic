@@ -8,7 +8,7 @@ Proposta acadèmica d’Hèctor Pascual Comín per a una ONG fictícia. El mapa,
 
 | Visualització | Datawrapper | CSV |
 |---|---|---|
-| Mapa de CO₂ per habitant, 2019 | https://datawrapper.dwcdn.net/phgC0/1/ | `dades/mapa_2019.csv` |
+| Mapa de CO₂ per habitant, 2019 | https://datawrapper.dwcdn.net/phgC0/2/ | `dades/mapa_2019.csv` |
 | Taula amb cerca, ordenació i barres, 2019 | https://datawrapper.dwcdn.net/lz0P9/1/ | `dades/taula_2019.csv` |
 | Evolució per habitant, 1990–2019 | https://datawrapper.dwcdn.net/VI34q/1/ | `dades/evolucio_per_habitant.csv` |
 | Evolució de totals, 1990–2019 | https://datawrapper.dwcdn.net/MOiuV/1/ | `dades/evolucio_totals.csv` |
